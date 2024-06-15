@@ -6,4 +6,4 @@ Cobblenav is inspired by an item from the Pokemon games. Similar to how the poke
 
 - [Commands](https://github.com/gatekeep06/Cobblenav/wiki/Commands)
 
-- [Craft Recepies](https://github.com/gatekeep06/Cobblenav/wiki/Recipes)
+- [Craft Recipes](https://github.com/gatekeep06/Cobblenav/wiki/Recipes)
